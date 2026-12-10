@@ -1,0 +1,10 @@
+* 93a0549 (HEAD -> arreglo-0327, origin/arreglo-0327) Recuperar página de bebidas
+* ece83fd Revert "Reorganizar el menú"
+* 8d655d7 (origin/main, origin/HEAD, main) Añadir el pie de página
+* a860df3 Quitar ficheros que no se usan
+* f6fc7b4 Cambiar el color de la cabecera
+* 3cb46c5 Reorganizar el menú
+* a2892fe Añadir la página de bebidas
+* e1dd813 Añadir la página de postres
+* 9cc6885 Añadir la página de entrantes
+* 4fcd701 Commit inicial con la portada del recetario
